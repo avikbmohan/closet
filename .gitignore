@@ -1,0 +1,12 @@
+# Personal data never goes in this repo: photos, the real inventory, the wear log.
+/data/
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.HEIC
+
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/

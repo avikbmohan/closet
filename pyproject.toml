@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "closet"
+version = "0.1.0"
+description = "Know what you own, what's clean, and what to wear."
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = ["closet"]

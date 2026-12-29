@@ -1,0 +1,8 @@
+{
+  "entries": [
+    {"id": "socks-adidas-black-full", "category": "socks", "quantity": 6, "brand": "Adidas", "color": "black", "length": "full", "location": "bin 1"},
+    {"id": "socks-under-armour-black-full", "category": "socks", "quantity": 4, "brand": "Under Armour", "color": "black", "length": "full", "location": "bin 2", "laundry": 1},
+    {"id": "socks-home", "category": "socks", "quantity": 7, "name": "Home socks", "use": ["home"], "contains": ["gray ankle", "white quarter"], "location": "bin 3"},
+    {"id": "jeans-black", "category": "jeans", "quantity": 1, "color": "black", "location": "right wall, lower rod", "wear_again": 1}
+  ]
+}
